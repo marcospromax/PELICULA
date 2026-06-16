@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineCritic — Acción</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="theme-accion">
+
+<header>
+  <h1 class="site-title">CineCritic</h1>
+  <p class="site-subtitle">Página web para dejar críticas a las películas</p>
+</header>
+
+<nav class="tabs-container">
+  <div class="tabs">
+    <a class="tab-btn" href="terror.html">Terror</a>
+    <a class="tab-btn active" href="accion.html" aria-current="page">Acción</a>
+    <a class="tab-btn" href="romance.html">Romance</a>
+    <a class="tab-btn" href="comedia.html">Comedia</a>
+    <a class="tab-btn" href="drama.html">Drama</a>
+    <a class="tab-btn" href="anime.html">Anime</a>
+  </div>
+</nav>
+
+<main class="genre-panel">
+  <div class="genre-header">
+    <span class="genre-name">Acción</span>
+  </div>
+  <div class="movies-grid">
+
+      <div class="movie-card">
+        <img class="poster-img"
+             src="https://upload.wikimedia.org/wikipedia/en/9/98/John_Wick_TeaserPoster.jpg"
+             alt="John Wick"
+             onerror="this.style.display='none'">
+        <div class="card-overlay">
+          <div class="overlay-title">John Wick</div>
+          <div class="overlay-meta">2014 · Chad Stahelski</div>
+          <div class="overlay-desc">Un ex asesino sale del retiro cuando le matan a su perro. Lo que sigue es una de las coreografías de acción más impresionantes del cine moderno.</div>
+          <div class="stars-label">Tu calificación</div>
+          <div class="stars">
+            <input type="radio" name="stars-accion-a0" id="s-a0-5"><label class="star" for="s-a0-5">★</label>
+            <input type="radio" name="stars-accion-a0" id="s-a0-4"><label class="star" for="s-a0-4">★</label>
+            <input type="radio" name="stars-accion-a0" id="s-a0-3"><label class="star" for="s-a0-3">★</label>
+            <input type="radio" name="stars-accion-a0" id="s-a0-2"><label class="star" for="s-a0-2">★</label>
+            <input type="radio" name="stars-accion-a0" id="s-a0-1"><label class="star" for="s-a0-1">★</label>
+          </div>
+          <textarea class="comment-box" placeholder="Escribí tu crítica..."></textarea>
+          <button class="send-btn">Publicar crítica</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img class="poster-img"
+             src="https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_FMjpg_UX1000_.jpg"
+             alt="Avengers: Endgame"
+             onerror="this.style.display='none'">
+        <div class="card-overlay">
+          <div class="overlay-title">Avengers: Endgame</div>
+          <div class="overlay-meta">2019 · Russo Brothers</div>
+          <div class="overlay-desc">Los Vengadores se enfrentan a Thanos en la batalla definitiva por el destino del universo. El épico final de la saga del Universo Cinematográfico Marvel.</div>
+          <div class="stars-label">Tu calificación</div>
+          <div class="stars">
+            <input type="radio" name="stars-accion-a1" id="s-a1-5"><label class="star" for="s-a1-5">★</label>
+            <input type="radio" name="stars-accion-a1" id="s-a1-4"><label class="star" for="s-a1-4">★</label>
+            <input type="radio" name="stars-accion-a1" id="s-a1-3"><label class="star" for="s-a1-3">★</label>
+            <input type="radio" name="stars-accion-a1" id="s-a1-2"><label class="star" for="s-a1-2">★</label>
+            <input type="radio" name="stars-accion-a1" id="s-a1-1"><label class="star" for="s-a1-1">★</label>
+          </div>
+          <textarea class="comment-box" placeholder="Escribí tu crítica..."></textarea>
+          <button class="send-btn">Publicar crítica</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img class="poster-img"
+             src="https://upload.wikimedia.org/wikipedia/en/f/fb/Gladiator_%282000_film_poster%29.png"
+             alt="Gladiador"
+             onerror="this.style.display='none'">
+        <div class="card-overlay">
+          <div class="overlay-title">Gladiador</div>
+          <div class="overlay-meta">2000 · Ridley Scott</div>
+          <div class="overlay-desc">Un general romano cae en desgracia y se convierte en gladiador para vengarse del emperador que mató a su familia. Épica, brutal y con una banda sonora que te eriza la piel.</div>
+          <div class="stars-label">Tu calificación</div>
+          <div class="stars">
+            <input type="radio" name="stars-accion-a2" id="s-a2-5"><label class="star" for="s-a2-5">★</label>
+            <input type="radio" name="stars-accion-a2" id="s-a2-4"><label class="star" for="s-a2-4">★</label>
+            <input type="radio" name="stars-accion-a2" id="s-a2-3"><label class="star" for="s-a2-3">★</label>
+            <input type="radio" name="stars-accion-a2" id="s-a2-2"><label class="star" for="s-a2-2">★</label>
+            <input type="radio" name="stars-accion-a2" id="s-a2-1"><label class="star" for="s-a2-1">★</label>
+          </div>
+          <textarea class="comment-box" placeholder="Escribí tu crítica..."></textarea>
+          <button class="send-btn">Publicar crítica</button>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img class="poster-img"
+             src="https://upload.wikimedia.org/wikipedia/en/1/1c/The_Dark_Knight_%282008_film%29.jpg"
+             alt="The Dark Knight"
+             onerror="this.style.display='none'">
+        <div class="card-overlay">
+          <div class="overlay-title">The Dark Knight</div>
+          <div class="overlay-meta">2008 · Christopher Nolan</div>
+          <div class="overlay-desc">Batman enfrenta al Joker, un agente del caos que quiere destruir Gotham. Más que un superhéroe, un drama sobre moralidad con actuaciones que pasaron a la historia.</div>
+          <div class="stars-label">Tu calificación</div>
+          <div class="stars">
+            <input type="radio" name="stars-accion-a3" id="s-a3-5"><label class="star" for="s-a3-5">★</label>
+            <input type="radio" name="stars-accion-a3" id="s-a3-4"><label class="star" for="s-a3-4">★</label>
+            <input type="radio" name="stars-accion-a3" id="s-a3-3"><label class="star" for="s-a3-3">★</label>
+            <input type="radio" name="stars-accion-a3" id="s-a3-2"><label class="star" for="s-a3-2">★</label>
+            <input type="radio" name="stars-accion-a3" id="s-a3-1"><label class="star" for="s-a3-1">★</label>
+          </div>
+          <textarea class="comment-box" placeholder="Escribí tu crítica..."></textarea>
+          <button class="send-btn">Publicar crítica</button>
+        </div>
+      </div>
+
+  </div>
+</main>
+
+<footer>
+  Alumno: Marcos Quiroz
+</footer>
+
+</body>
+</html>

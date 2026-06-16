@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CineCritic — Romance</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="theme-romance">
+
+<header>
+  <h1 class="site-title">CineCritic</h1>
+  <p class="site-subtitle">Página web para dejar críticas a las películas</p>
+</header>
+
+<nav class="tabs-container">
+  <div class="tabs">
+    <a class="tab-btn" href="terror.html">Terror</a>
+    <a class="tab-btn" href="accion.html">Acción</a>
+    <a class="tab-btn active" href="romance.html" aria-current="page">Romance</a>
+    <a class="tab-btn" href="comedia.html">Comedia</a>
+    <a class="tab-btn" href="drama.html">Drama</a>
+    <a class="tab-btn" href="anime.html">Anime</a>
+  </div>
+</nav>
+
+<main class="genre-panel">
+  <div class="genre-header">
+    <span class="genre-name">Romance</span>
+  </div>
+  <div class="movies-grid">
+
+      <div class="movie-card">
+        <img class="poster-img"
+             src="https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png"
+             alt="La La Land"
+             onerror="this.style.display='none'">
+        <div class="card-overlay">
+          <div class="overlay-title">La La Land</div>
+          <div class="overlay-meta">2016 · Damien Chazelle</div>
+          <div class="overlay-desc">Un pianista de jazz y una actriz aspiran a sus sueños en Los Ángeles mientras se enamoran. Musical, romántico y con un final que te dejó a todos pensando en las elecciones.</div>
+          <div class="stars-label">Tu calificación</div>
+          <div class="stars">
+            <input type="radio" name="stars-romance-r0" id="s-r0-5"><label class="star" for="s-r0-5">★</label>
+            <input type="radio" name="stars-romance-r0" id="s-r0-4"><label class="star" for="s-r0-4">★</label>
+            <input type="radio" name="stars-romance-r0" id="s-r0-3"><label class="star" for="s-r0-3">★</label>
+            <input type="radio" name="stars-romance-r0" id="s-r0-2"><label class="star" for="s-r0-2">★</label>
+            <input type="radio" name="stars-romance-r0" id="s-r0-1"><label class="star" for="s-r0-1">★</label>
+          </div>
+          <textarea class="comment-box" placeholder="Escribí tu crítica..."></textarea>
+          <button class="send-btn">Publicar crítica</button>
+        </div>
+      </div>
+
+  </div>
+</main>
+
+<footer>
+  Alumno: Marcos Quiroz
+</footer>
+
+</body>
+</html>
