@@ -1,12 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CineCritic — Inicio</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineCritic — Inicio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
 </head>
 <body class="theme-index">
 
@@ -16,7 +15,13 @@
 </header>
 
 <nav class="tabs-container">
-  <div class="tabs">
+  <button class="hamburger-btn" id="hamburger-toggle" aria-label="Abrir menú">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="tabs" id="nav-tabs">
     <a class="tab-btn" href="terror.html">Terror</a>
     <a class="tab-btn" href="accion.html">Acción</a>
     <a class="tab-btn" href="romance.html">Romance</a>
@@ -27,7 +32,7 @@
 </nav>
 
 <main>
-  <BR></BR>
+  <br>
 
   <section class="genres-section">
     <p class="section-label">Explorar por género</p>
@@ -70,6 +75,16 @@
 <footer>
   Alumno: Marcos Quiroz
 </footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger-toggle');
+  const navTabs = document.getElementById('nav-tabs');
+
+  hamburger.addEventListener('click', () => {
+    navTabs.classList.toggle('open');
+    hamburger.classList.toggle('active');
+  });
+</script>
 
 </body>
 </html>

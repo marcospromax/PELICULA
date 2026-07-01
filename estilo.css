@@ -12,7 +12,7 @@ body {
   line-height: 1.5;
 }
 
-/* colores temáticos */
+/* Colores temáticos */
 .theme-index   { --acento: #c8a84b; --fondo: #0f0d08; --fondo-header: #080704; --borde: #2e2810; --atenuado: #8a7d55; }
 .theme-terror  { --acento: #d94040; --fondo: #270a0a; --fondo-header: #160505; --borde: #3a1212; --atenuado: #a37575; }
 .theme-accion  { --acento: #cc5500; --fondo: #271509; --fondo-header: #160b04; --borde: #3a2210; --atenuado: #a38875; }
@@ -79,7 +79,7 @@ header {
 .genre-panel, .genres-section {
   max-width: 1100px;
   margin: auto;
-  padding: 3rem 1.5rem; /* Más espacio en blanco */
+  padding: 3rem 1.5rem;
 }
 
 .genre-header, .section-label {
@@ -94,25 +94,25 @@ header {
 
 .movies-grid, .genres-grid {
   display: grid;
-  gap: 1.5rem; /* Un poco más de separación entre tarjetas */
+  gap: 1.5rem;
 }
 
 .movies-grid {
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); /* Tarjetas un poco más anchas para que no se vea tan apretado */
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
 }
 
 .movie-card {
   position: relative;
   overflow: hidden;
   aspect-ratio: 2 / 3;
-  border-radius: 12px; /* Bordes más suaves */
+  border-radius: 12px;
   background: var(--fondo-header);
-  box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* Sombra suave para dar profundidad */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
   transition: transform 0.2s ease;
 }
 
 .movie-card:hover {
-  transform: translateY(-5px); /* Efecto de levantar al pasar el mouse */
+  transform: translateY(-5px);
 }
 
 .poster-img {
@@ -159,7 +159,6 @@ header {
   font-size: 0.85rem;
 }
 
-
 .comment-box {
   width: 100%;
   height: 60px;
@@ -196,7 +195,6 @@ header {
   opacity: 0.8;
 }
 
-
 .genres-grid {
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
@@ -230,7 +228,7 @@ header {
   opacity: 0.8;
 }
 
-/* Colores de inicio */
+/* Tarjetas de inicio */
 .card-terror  { --tarjeta-fondo: #160505; --tarjeta-color: #e0aaaa; --tarjeta-acento: #d94040; }
 .card-accion  { --tarjeta-fondo: #160b04; --tarjeta-color: #e0c4a0; --tarjeta-acento: #cc5500; }
 .card-romance { --tarjeta-fondo: #170410; --tarjeta-color: #e0a8cc; --tarjeta-acento: #cc1a7a; }
@@ -247,55 +245,106 @@ footer {
   border-top: 1px solid var(--borde);
 }
 
-/* TABLETS (Pantallas medianas de hasta 768px de ancho) */
+/* Botón Hamburguesa Estilos Generales (Oculto por defecto en escritorio) */
+.hamburger-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 1rem auto;
+}
+
+.hamburger-btn span {
+  width: 100%;
+  height: 3px;
+  background-color: var(--acento);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* ==========================================
+   TABLETS (Hasta 768px de ancho)
+   ========================================== */
 @media (max-width: 768px) {
   header {
-    padding: 2rem 1rem; /* Reducimos el espacio vertical para ganar pantalla */
+    padding: 2rem 1rem;
   }
 
   .site-title {
-    font-size: 1.8rem; /* Achicamos un poco el título principal */
+    font-size: 1.8rem;
   }
 
   .genre-panel, .genres-section {
-    padding: 2rem 1rem; /* Ajustamos los márgenes laterales */
+    padding: 2rem 1rem;
   }
 }
 
-/* CELULARES (Pantallas chicas de hasta 480px de ancho) */
+
 @media (max-width: 480px) {
   .site-title {
-    font-size: 1.5rem; /* Tamaño de título ideal para celulares */
+    font-size: 1.5rem;
   }
 
   .site-subtitle {
-    font-size: 0.85rem; /* Ajustamos el subtítulo */
+    font-size: 0.85rem;
   }
 
+  /* Mostramos el botón */
+  .hamburger-btn {
+    display: flex;
+  }
+
+  /* Efecto X al abrir menú */
+  .hamburger-btn.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+  .hamburger-btn.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger-btn.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+
+  /* Modificamos las solapas para que se oculten y se pongan en lista */
   .tabs {
-    justify-content: flex-start; /* Permite que el menú deslice de izquierda a derecha con el dedo */
-    padding: 0.5rem;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem;
+    background: var(--fondo-header);
+    border-top: 1px solid var(--borde);
+  }
+
+  /* Clase que activa JavaScript para mostrar el menú */
+  .tabs.open {
+    display: flex;
   }
 
   .tab-btn {
-    padding: 0.5rem 1rem; /* Botones más compactos y cómodos para tocar con el dedo */
-    font-size: 0.8rem;
+    width: 100%;
+    text-align: center;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
   }
 
   .movies-grid {
-    /* CAMBIO CLAVE: Bajamos el mínimo a 140px para que entren exactamente 2 columnas de películas en celulares, evitando que quede una sola tarjeta gigante que ocupe toda la pantalla */
     grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-    gap: 1rem; /* Reducimos la separación para optimizar el espacio */
+    gap: 1rem;
   }
 
   .genres-grid {
-    /* En celulares muy chicos, las categorías del inicio se apilan en 1 sola columna cómoda */
     grid-template-columns: 1fr;
     gap: 1rem;
   }
 
   .card-overlay {
-    padding: 0.8rem; /* Espaciado interno más compacto para que entre bien la sinopsis y el formulario */
+    padding: 0.8rem;
   }
 
   .overlay-title {
@@ -303,6 +352,6 @@ footer {
   }
 
   .overlay-desc {
-    font-size: 0.75rem; /* Texto un poquitito más chico para no saturar la tarjeta */
+    font-size: 0.75rem;
   }
 }
